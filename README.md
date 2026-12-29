@@ -5,118 +5,120 @@
 
 <br />
 
-<!-- Dynamic Animated Typing Tagline -->
+<!-- Dynamic Animated Typing Intro -->
 <a href="https://github.com/paskalisfarelnata">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=42&lines=Turning+Raw+Data+into+Future+Intelligence+%E2%9C%A8;Building+Automated+EDA+%26+Interactive+Streamlit+Apps+%F0%9F%93%8A;Statistical+Modeling+%E2%80%A2+Machine+Learning+%E2%80%A2+Visualization+%F0%9F%94%AC;Data+Science+%26+Analytics+Enthusiast+%40+ITSB+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1300&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=44&lines=Halo!+Selamat+datang+di+Data+Lab+Paskalis+Farelnata+%E2%9C%A8;Mahasiswa+Sains+Data+ITSB+%E2%80%A2+Future+Data+Scientist+%F0%9F%94%AC;Mengubah+Data+Mentah+Menjadi+Insight+%26+Aplikasi+Interaktif+%F0%9F%93%8A;Belajar.+Bereksperimen.+Membangun+Masa+Depan+Data.+%F0%9F%9A%80" alt="Animasi perkenalan" />
 </a>
 
-<br />
-
-<!-- Quick Navigation & Status Badges -->
 <p>
-  <a href="#-interactive-lab-console"><img src="https://img.shields.io/badge/LAB_CONSOLE-EXPLORE-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="Lab Console" /></a>
-  <a href="#-featured-research--projects"><img src="https://img.shields.io/badge/PROJECTS-FEATURED-6366F1?style=for-the-badge&logo=streamlit&logoColor=white" alt="Projects" /></a>
-  <a href="#-data-science-toolkit"><img src="https://img.shields.io/badge/TECH_STACK-MATRIX-F59E0B?style=for-the-badge&logo=plotly&logoColor=white" alt="Tech Stack" /></a>
-  <a href="#-live-github-telemetry"><img src="https://img.shields.io/badge/TELEMETRY-LIVE-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Live Telemetry" /></a>
+  <b>Data Science &nbsp;|&nbsp; Statistical Analytics &nbsp;|&nbsp; Machine Learning</b>
+</p>
+
+<p>
+  Bereksperimen dengan data, membangun otomasi analitik, dan menciptakan solusi interaktif untuk masa depan.
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,html,css,git,github,vscode&theme=dark" alt="Core Skills" />
+</p>
+
+<p>
+  <a href="#-tentang-aku"><img src="https://img.shields.io/badge/TENTANG_AKU-0EA5E9?style=for-the-badge&logo=python&logoColor=white" alt="Tentang Aku" /></a>
+  <a href="#-yang-sedang-kupelajari--toolkit"><img src="https://img.shields.io/badge/TOOLKIT-6366F1?style=for-the-badge&logo=plotly&logoColor=white" alt="Toolkit" /></a>
+  <a href="#-proyek--riset-unggulan"><img src="https://img.shields.io/badge/PROYEK_%26_RISET-F59E0B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Proyek" /></a>
+  <a href="#-aktivitas--telemetri-github"><img src="https://img.shields.io/badge/TELEMETRI_LIVE-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Telemetri" /></a>
 </p>
 
 </div>
 
 ---
 
-## 🧪 Interactive Lab Console
+## 👋 Tentang Aku
 
-> 💡 *Klik panel di bawah ini untuk membuka konsol interaktif & detail riset saya.*
+Halo! Aku **Paskalis Farelnata**, mahasiswa **Sains Data di Institut Teknologi Sains Bandung (ITSB)**.
+Saat ini aku fokus mendalami dunia **Data Science, Analisis Statistik, dan Machine Learning** menggunakan **Python**, sambil membangun aplikasi analitik interaktif yang mudah digunakan.
 
-<details open>
-<summary><b>⚡ <code>$ python about_farel.py</code> — Executive Profile & Vision</b></summary>
-<br />
-
-```python
-from dataclasses import dataclass, field
-from typing import List
-
-
-@dataclass
-class FutureDataScientist:
-    name: str = "Paskalis Farelnata"
-    handle: str = "@paskalisfarelnata"
-    campus: str = "Institut Teknologi Sains Bandung (ITSB)"
-    mission: str = "Transforming noisy datasets into automated, human-centric intelligence."
-    core_focus: List[str] = field(default_factory=lambda: [
-        "Automated Exploratory Data Analysis (Auto-EDA)",
-        "Statistical Sampling, Survey & Quantitative Research",
-        "Interactive Data Applications (Streamlit & Plotly)",
-        "Predictive Modeling & Machine Learning Pipelines",
-    ])
-    currently_leveling_up: List[str] = field(default_factory=lambda: [
-        "End-to-End Machine Learning & Feature Engineering",
-        "AI-Powered Analytics & Modern Data Apps",
-        "Data Storytelling & Executive BI Dashboards",
-    ])
-
-    def status(self) -> str:
-        return "🟢 Open for Data Science Collaborations, Research & Analytics Projects"
-
-
-if __name__ == "__main__":
-    farel = FutureDataScientist()
-    print(farel.status())
-```
-
-</details>
+- 🔬 Mengolah & membersihkan data mentah hingga siap analisis (*data cleaning*, *sampling*, & riset survei kuantitatif)
+- 📊 Membangun *dashboard* **Auto-EDA** dan visualisasi interaktif dengan **Streamlit, Plotly, & Tableau**
+- 🤖 Mempelajari pemodelan statistik & *Machine Learning* menggunakan **Scikit-learn, Statsmodels, & SciPy**
+- 🚀 Mendokumentasikan perjalanan belajar, riset, dan proyek *Future Data Scientist* di GitHub
 
 <details>
-<summary><b>🗺️ <code>$ cat future_roadmap.md</code> — Future Data Scientist Trajectory</b></summary>
+<summary><b>🗺️ Lihat Peta Jalan Future Data Scientist (Klik untuk buka)</b></summary>
 <br />
 
-| Phase | Domain | Key Focus & Milestones | Status |
+| Tahap | Fokus Utama | Teknologi & Capaian | Status |
 | :---: | :--- | :--- | :---: |
-| **01** | **Statistical Foundations** | Sampling Techniques, Quantitative Survey Research, Hypothesis Testing (`SciPy`, `Statsmodels`) | `██████████` **Active** |
-| **02** | **Automated Analytics & BI** | Auto-EDA Systems, Dynamic Dashboards, Automated PDF/Excel Reports (`Streamlit`, `Plotly`, `Tableau`) | `█████████░` **Building** |
-| **03** | **Applied Machine Learning** | Supervised/Unsupervised Pipelines, Model Evaluation & Feature Engineering (`Scikit-learn`) | `███████░░░` **Scaling** |
-| **04** | **Future AI & Data Systems** | LLM-Augmented Analytics, Intelligent Data Agents & Production Data Apps | `█████░░░░░` **Exploring** |
+| **01** | **Fondasi Statistik & Survei** | Teknik Sampling, Riset Kuantitatif, Uji Hipotesis (`SciPy`, `Statsmodels`) | `██████████` **Aktif** |
+| **02** | **Otomasi EDA & Visualisasi** | Dashboard Auto-EDA, Laporan Otomatis PDF/Excel (`Streamlit`, `Plotly`, `Tableau`) | `█████████░` **Membangun** |
+| **03** | **Applied Machine Learning** | Pipeline Klasifikasi/Regresi, *Feature Engineering* & Evaluasi Model (`Scikit-learn`) | `███████░░░` **Berkembang** |
+| **04** | **Future AI & Data Apps** | Analitik Berbantuan AI, *Intelligent Data Agents* & Aplikasi Data Modern | `█████░░░░░` **Eksplorasi** |
 
 </details>
 
 ---
 
-## ⚙️ End-to-End Data Science Pipeline
+## ⚙️ Alur Kerja Data Science
 
 <div align="center">
-  <img src="./assets/data-pipeline.svg" alt="Data Science Pipeline Architecture" width="100%" />
+  <img src="./assets/data-pipeline.svg" alt="Alur Kerja Data Science Paskalis Farelnata" width="100%" />
 </div>
 
 ---
 
-## 🚀 Featured Research & Projects
+## 🧠 Yang Sedang Kupelajari & Toolkit
+
+<div align="center">
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0B132B?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-0B132B?style=for-the-badge&logo=pandas&logoColor=A5B4FC" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0B132B?style=for-the-badge&logo=numpy&logoColor=67E8F9" alt="NumPy" />
+  <img src="https://img.shields.io/badge/SciPy-0B132B?style=for-the-badge&logo=scipy&logoColor=60A5FA" alt="SciPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-0B132B?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24" alt="Scikit-Learn" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-0B132B?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Plotly-0B132B?style=for-the-badge&logo=plotly&logoColor=818CF8" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Tableau-0B132B?style=for-the-badge&logo=tableau&logoColor=38BDF8" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Statsmodels-0B132B?style=for-the-badge&logo=python&logoColor=34D399" alt="Statsmodels" />
+  <img src="https://img.shields.io/badge/Google_Colab-0B132B?style=for-the-badge&logo=googlecolab&logoColor=F59E0B" alt="Google Colab" />
+</p>
+
+</div>
+
+---
+
+## 🚀 Proyek & Riset Unggulan
+
+Kumpulan proyek, eksperimen, dan penelitian yang menjadi bagian dari perjalanan belajarku di dunia Data Science:
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/paskalisfarelnata/EDA-Auto-Dashboard-">EDA-Auto-Dashboard</a></h3>
-      <p><b>Automated Exploratory Data Analysis & Interactive Analytics Platform</b></p>
-      <p>Aplikasi analitik otomatis berbasis <b>Python & Streamlit</b> yang mempercepat proses eksplorasi dataset—lengkap dengan visualisasi interaktif, analisis statistik, pemodelan dasar, hingga ekspor laporan otomatis ke <b>PDF & Excel</b>.</p>
+      <p><b>Platform Otomasi Exploratory Data Analysis & Analitik Interaktif</b></p>
+      <p>Aplikasi analitik otomatis berbasis <b>Python & Streamlit</b> untuk mempercepat eksplorasi dataset—dilengkapi grafik interaktif, statistik deskriptif, pemodelan dasar, hingga ekspor laporan otomatis ke <b>PDF & Excel</b>.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8" />
         <img src="https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=FF4B4B" />
         <img src="https://img.shields.io/badge/Plotly-0F172A?style=flat-square&logo=plotly&logoColor=818CF8" />
         <img src="https://img.shields.io/badge/Scikit--Learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=FBBF24" />
-        <img src="https://img.shields.io/badge/Statsmodels-0F172A?style=flat-square&logo=scipy&logoColor=34D399" />
       </p>
       <details>
-        <summary>🔎 <i>Inspect Architecture</i></summary>
+        <summary>🔎 <i>Lihat Detail Fitur</i></summary>
         <ul>
-          <li>Modular structure: <code>backend/</code>, <code>frontend/</code>, <code>data/</code>, <code>outputs/</code></li>
-          <li>Interactive grids via <code>streamlit-aggrid</code> & static export via <code>kaleido</code></li>
-          <li>Automated report generation with <code>fpdf2</code>, <code>reportlab</code>, <code>xlsxwriter</code> & <code>jinja2</code></li>
+          <li>Arsitektur modular: <code>backend/</code>, <code>frontend/</code>, <code>data/</code>, & <code>outputs/</code></li>
+          <li>Tabel interaktif via <code>streamlit-aggrid</code> & grafik tajam dengan <code>plotly</code> + <code>kaleido</code></li>
+          <li>Ekspor laporan otomatis menggunakan <code>fpdf2</code>, <code>reportlab</code>, <code>xlsxwriter</code>, & <code>jinja2</code></li>
         </ul>
       </details>
     </td>
     <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/paskalisfarelnata/Teknik-Sampling-dan-Survei-">Teknik Sampling & Survei (ITSB)</a></h3>
-      <p><b>Quantitative Research: Social Media Impact on Academic Focus</b></p>
-      <p>Penelitian kuantitatif terhadap <b>79 responden mahasiswa ITSB</b> untuk mengukur pengaruh penggunaan media sosial terhadap konsentrasi belajar—mulai dari desain kuesioner, <i>data cleaning</i>, analisis statistik di <b>Google Colab</b>, hingga visualisasi di <b>Tableau Public</b>.</p>
+      <p><b>Riset Kuantitatif: Dampak Media Sosial terhadap Konsentrasi Belajar</b></p>
+      <p>Penelitian kuantitatif terhadap <b>79 responden mahasiswa ITSB</b> mengenai pengaruh media sosial terhadap fokus belajar—mencakup perancangan survei, <i>data cleaning</i>, analisis statistik di <b>Google Colab</b>, serta dashboard visual di <b>Tableau Public</b>.</p>
       <p>
         <img src="https://img.shields.io/badge/Statistics-0F172A?style=flat-square&logo=googlescholar&logoColor=38BDF8" />
         <img src="https://img.shields.io/badge/Google_Colab-0F172A?style=flat-square&logo=googlecolab&logoColor=FBBF24" />
@@ -124,11 +126,11 @@ if __name__ == "__main__":
         <img src="https://img.shields.io/badge/Survey_Research-0F172A?style=flat-square&logo=databricks&logoColor=34D399" />
       </p>
       <details>
-        <summary>🔎 <i>Inspect Methodology</i></summary>
+        <summary>🔎 <i>Lihat Detail Metodologi</i></summary>
         <ul>
-          <li>Structured raw & cleaned survey datasets (<code>kuesioner_medsos_CLEAN.csv</code>)</li>
-          <li>Reproducible statistical workflow linked to Google Colab & Tableau Public</li>
-          <li>Executive slide presentation summarizing academic impact findings</li>
+          <li>Dataset mentah & bersih terdokumentasi rapi (<code>kuesioner_medsos_CLEAN.csv</code>)</li>
+          <li>Analisis statistik reproduksibel terhubung ke Google Colab & Tableau Public</li>
+          <li>Slide presentasi hasil temuan pengaruh media sosial di lingkungan kampus</li>
         </ul>
       </details>
     </td>
@@ -137,42 +139,13 @@ if __name__ == "__main__":
 
 ---
 
-## 🧠 Data Science Toolkit
-
-<div align="center">
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,html,css,git,github,vscode&theme=dark" alt="Core Languages & Tools" />
-</p>
-
-</div>
-
-<details open>
-<summary><b>📦 Click to Toggle Full Stack Matrix (Libraries & Platforms)</b></summary>
-<br />
-
-<div align="center">
-
-| Category | Technologies & Libraries |
-| :--- | :--- |
-| **Data Manipulation & Math** | ![Python](https://img.shields.io/badge/Python-0B132B?style=for-the-badge&logo=python&logoColor=38BDF8) ![Pandas](https://img.shields.io/badge/Pandas-0B132B?style=for-the-badge&logo=pandas&logoColor=A5B4FC) ![NumPy](https://img.shields.io/badge/NumPy-0B132B?style=for-the-badge&logo=numpy&logoColor=67E8F9) ![SciPy](https://img.shields.io/badge/SciPy-0B132B?style=for-the-badge&logo=scipy&logoColor=60A5FA) |
-| **Machine Learning & Stats** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0B132B?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24) ![Statsmodels](https://img.shields.io/badge/Statsmodels-0B132B?style=for-the-badge&logo=python&logoColor=34D399) ![Google Colab](https://img.shields.io/badge/Google_Colab-0B132B?style=for-the-badge&logo=googlecolab&logoColor=F59E0B) |
-| **Visualization & Data Apps** | ![Streamlit](https://img.shields.io/badge/Streamlit-0B132B?style=for-the-badge&logo=streamlit&logoColor=FF4B4B) ![Plotly](https://img.shields.io/badge/Plotly-0B132B?style=for-the-badge&logo=plotly&logoColor=818CF8) ![Tableau](https://img.shields.io/badge/Tableau-0B132B?style=for-the-badge&logo=tableau&logoColor=38BDF8) ![Matplotlib](https://img.shields.io/badge/Matplotlib_%26_Seaborn-0B132B?style=for-the-badge&logo=python&logoColor=FDE68A) |
-| **Reporting & Automation** | ![Jinja2](https://img.shields.io/badge/Jinja2-0B132B?style=for-the-badge&logo=jinja&logoColor=F87171) ![PDF Reports](https://img.shields.io/badge/ReportLab_%2F_FPDF2-0B132B?style=for-the-badge&logo=adobeacrobatreader&logoColor=FB7185) ![Excel Automation](https://img.shields.io/badge/OpenPyXL_%2F_XlsxWriter-0B132B?style=for-the-badge&logo=microsoftexcel&logoColor=34D399) |
-
-</div>
-
-</details>
-
----
-
-## 📡 Live GitHub Telemetry
+## 📡 Aktivitas & Telemetri GitHub
 
 <div align="center">
 
 <!-- Live Contribution Time-Series Graph -->
 <a href="https://github.com/paskalisfarelnata">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paskalisfarelnata&bg_color=070c1a&color=38bdf8&line=fbbf24&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&custom_title=Paskalis%20Farelnata%20%E2%80%94%20Contribution%20Time-Series" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paskalisfarelnata&bg_color=070c1a&color=38bdf8&line=fbbf24&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&custom_title=Paskalis%20Farelnata%20%E2%80%94%20Contribution%20Time-Series" alt="Grafik Aktivitas GitHub" width="100%" />
 </a>
 
 <br /><br />
@@ -181,10 +154,15 @@ if __name__ == "__main__":
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paskalisfarelnata/paskalisfarelnata/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/paskalisfarelnata/paskalisfarelnata/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/paskalisfarelnata/paskalisfarelnata/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animasi Contribution Snake GitHub" src="https://raw.githubusercontent.com/paskalisfarelnata/paskalisfarelnata/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 <br /><br />
+
+<!-- Animated Motivational Closing Quote -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1800&color=A5B4FC&center=true&vCenter=true&width=700&height=36&lines=Data+bukan+sekadar+angka+%E2%80%94+tapi+cerita+tentang+masa+depan.;Terus+belajar%2C+bereksperimen%2C+dan+bertumbuh+setiap+hari.+%E2%9C%A8" alt="Pesan penutup" />
+
+<br />
 
 <!-- Futuristic Animated Footer Wave -->
 <img src="./assets/footer-wave.svg" alt="Footer Wave" width="100%" />

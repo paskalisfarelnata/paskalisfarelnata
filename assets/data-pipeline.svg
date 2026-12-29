@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="Future Data Science Architecture Pipeline">
+  <defs>
+    <style>
+      @keyframes packetMove {
+        0% { stroke-dashoffset: 60; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .conduit { stroke-dasharray: 8 7; animation: packetMove 1.8s linear infinite; }
+      .badge-glow { animation: softPulse 2.8s ease-in-out infinite; }
+    </style>
+
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1a"/>
+      <stop offset="100%" stop-color="#0e1630"/>
+    </linearGradient>
+
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Container -->
+  <rect x="4" y="4" width="1192" height="197" rx="18" fill="url(#pipeBg)" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.4"/>
+
+  <!-- Section micro-header -->
+  <text x="34" y="34" font-family="'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#64748b">END-TO-END DATA SCIENCE ARCHITECTURE</text>
+  <text x="1166" y="34" text-anchor="end" font-family="'Consolas', monospace" font-size="12" fill="#38bdf8">4 STAGES · AUTOMATED</text>
+
+  <!-- Animated connecting conduits -->
+  <line x1="274" y1="112" x2="322" y2="112" stroke="#38bdf8" stroke-width="2.5" class="conduit"/>
+  <polygon points="326,112 316,106 316,118" fill="#38bdf8"/>
+
+  <line x1="566" y1="112" x2="614" y2="112" stroke="#818cf8" stroke-width="2.5" class="conduit"/>
+  <polygon points="618,112 608,106 608,118" fill="#818cf8"/>
+
+  <line x1="858" y1="112" x2="906" y2="112" stroke="#fbbf24" stroke-width="2.5" class="conduit"/>
+  <polygon points="910,112 900,106 900,118" fill="#fbbf24"/>
+
+  <!-- Stage 01 -->
+  <g transform="translate(34, 54)">
+    <rect width="240" height="122" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="url(#c1)" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="16" y="16" width="44" height="22" rx="6" fill="#0ea5e9" fill-opacity="0.2" class="badge-glow"/>
+    <text x="38" y="31" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#67e8f9">01</text>
+    <text x="16" y="64" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Data Ingestion &amp; Clean</text>
+    <text x="16" y="88" font-family="'Consolas', monospace" font-size="11.5" fill="#94a3b8">Pandas · NumPy · Survey</text>
+    <text x="16" y="106" font-family="'Consolas', monospace" font-size="11" fill="#38bdf8">Raw CSV / Forms → Clean</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(326, 54)">
+    <rect width="240" height="122" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="url(#c2)" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="16" y="16" width="44" height="22" rx="6" fill="#6366f1" fill-opacity="0.22" class="badge-glow"/>
+    <text x="38" y="31" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#c7d2fe">02</text>
+    <text x="16" y="64" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Statistical EDA</text>
+    <text x="16" y="88" font-family="'Consolas', monospace" font-size="11.5" fill="#94a3b8">SciPy · Statsmodels</text>
+    <text x="16" y="106" font-family="'Consolas', monospace" font-size="11" fill="#a5b4fc">Hypothesis &amp; Sampling</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(618, 54)">
+    <rect width="240" height="122" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="url(#c3)" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="16" y="16" width="44" height="22" rx="6" fill="#f59e0b" fill-opacity="0.2" class="badge-glow"/>
+    <text x="38" y="31" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#fde68a">03</text>
+    <text x="16" y="64" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Predictive Modeling</text>
+    <text x="16" y="88" font-family="'Consolas', monospace" font-size="11.5" fill="#94a3b8">Scikit-learn · Colab</text>
+    <text x="16" y="106" font-family="'Consolas', monospace" font-size="11" fill="#fbbf24">Features → ML Insights</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(910, 54)">
+    <rect width="256" height="122" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="url(#c4)" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="16" y="16" width="44" height="22" rx="6" fill="#10b981" fill-opacity="0.2" class="badge-glow"/>
+    <text x="38" y="31" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#6ee7b7">04</text>
+    <text x="16" y="64" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Interactive Data Apps</text>
+    <text x="16" y="88" font-family="'Consolas', monospace" font-size="11.5" fill="#94a3b8">Streamlit · Plotly · Tableau</text>
+    <text x="16" y="106" font-family="'Consolas', monospace" font-size="11" fill="#34d399">Auto Dashboards &amp; PDF</text>
+  </g>
+</svg>

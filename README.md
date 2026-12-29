@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Futuristic Animated Data Science HUD Banner -->
-<img src="./assets/hero-banner.svg" alt="Paskalis Farel Nata — Future Data Scientist" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Paskalis Farelnata — Future Data Scientist" width="100%" />
 
 <br />
 
@@ -39,7 +39,7 @@ from typing import List
 
 @dataclass
 class FutureDataScientist:
-    name: str = "Paskalis Farel Nata"
+    name: str = "Paskalis Farelnata"
     handle: str = "@paskalisfarelnata"
     campus: str = "Institut Teknologi Sains Bandung (ITSB)"
     mission: str = "Transforming noisy datasets into automated, human-centric intelligence."
@@ -172,7 +172,7 @@ if __name__ == "__main__":
 
 <!-- Live Contribution Time-Series Graph -->
 <a href="https://github.com/paskalisfarelnata">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paskalisfarelnata&bg_color=070c1a&color=38bdf8&line=fbbf24&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&custom_title=Paskalis%20Farel%20Nata%20%E2%80%94%20Contribution%20Time-Series" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paskalisfarelnata&bg_color=070c1a&color=38bdf8&line=fbbf24&point=22d3ee&area=true&area_color=1e3a8a&hide_border=true&custom_title=Paskalis%20Farelnata%20%E2%80%94%20Contribution%20Time-Series" alt="Contribution Activity Graph" width="100%" />
 </a>
 
 <br /><br />
